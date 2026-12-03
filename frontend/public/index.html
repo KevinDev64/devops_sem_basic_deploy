@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f1f3eb">
+    <meta name="description" content="Личное портфолио и проекты владельца сайта.">
+    <title>Портфолио</title>
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="module" src="/assets/site.js"></script>
+  </head>
+  <body>
+    <a class="skip" id="skip-link" href="#main">Перейти к содержимому</a>
+    <div class="page">
+      <header class="header">
+        <a class="wordmark" href="/"><span class="mark" aria-hidden="true"></span><span class="wordmark-label">Портфолио</span></a>
+        <nav class="navigation" aria-label="Основная навигация">
+          <a id="projects-link" class="nav-projects" href="/#projects">Проекты</a>
+          <a id="admin-link" class="button button-outline" href="/admin">Личный кабинет</a>
+          <div class="language-switch" id="language-switch" role="group" aria-label="Язык сайта">
+            <button type="button" data-language="ru" lang="ru" aria-label="Русский" aria-pressed="true">RU</button>
+            <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+          </div>
+        </nav>
+      </header>
+      <main id="main" tabindex="-1">
+        <p class="loading" role="status">Загрузка…</p>
+        <noscript>Включите JavaScript, чтобы открыть портфолио.</noscript>
+      </main>
+      <footer class="footer">
+        <a class="wordmark" href="/"><span class="mark" aria-hidden="true"></span><span class="wordmark-label">Портфолио</span></a>
+      </footer>
+    </div>
+  </body>
+</html>
